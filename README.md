@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0d1117,45:1e3a8a,100:00f7ff&text=Allan%20Kamau&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%26%20Full-Stack%20Engineer%20%C2%B7%20FastAPI%20%C2%B7%20PostgreSQL%20%C2%B7%20AI%20products&descAlignY=58&descSize=18" alt="Allan Kamau" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0d1117,45:1e3a8a,100:00f7ff&text=Allan%20Kamau&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20and%20Full-Stack%20Engineer%20%C2%B7%20FastAPI%20%C2%B7%20PostgreSQL%20%C2%B7%20AI%20products&descAlignY=58&descSize=18" alt="Allan Kamau" />
 </p>
 
 <p align="center">
@@ -124,10 +124,6 @@ I'm a Computer Science student in Kenya who builds production software end to en
 <p align="center">
   <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=Allankw-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Allankw-dev&layout=compact&langs_count=8&title_color=00F7FF&text_color=ffffff&bg_color=0d1117&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Allankw-dev&stroke=ffffff&background=0d1117&ring=00F7FF&fire=00F7FF&currStreakNum=ffffff&currStreakLabel=00F7FF&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
