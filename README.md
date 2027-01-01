@@ -56,7 +56,7 @@ I'm a Computer Science student in Kenya who builds production software end to en
         <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
         <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" />
       </p>
-      <a href="https://github.com/Allankw-dev/devpilot"><b>Code</b></a> · early development
+      <a href="https://devpilot-online.vercel.app"><b>Live site</b></a> · <a href="https://devpilot-online.vercel.app/example">Example review</a> · <a href="https://github.com/Allankw-dev/devpilot">Code</a> · early development
     </td>
   </tr>
   <tr>
